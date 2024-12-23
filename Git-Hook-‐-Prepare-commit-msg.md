@@ -37,57 +37,43 @@ git commit -m "fix(auth): resolve login issue"
 # ➡️ "🐛 fix(auth): resolve login issue"
 ```
 
-Here's an expanded table of commit types with detailed real-world examples:
-
 ## 🎯 Commit Types Reference
 
 ### Primary Types
 
 | Type | Emoji | Purpose | Examples |
 |------|-------|---------|----------|
-| feat | ✨ | New features | `feat: add user authentication system`<br>`feat(dashboard): implement data visualization`<br>`feat(api): add rate limiting endpoints`<br>`feat(search): implement elasticsearch integration` |
-| fix | 🐛 | Bug fixes | `fix: resolve memory leak in image processing`<br>`fix(auth): prevent token expiration issues`<br>`fix(ui): correct button alignment on mobile`<br>`fix(cart): resolve total calculation error` |
-| docs | 📝 | Documentation | `docs: update API documentation`<br>`docs(readme): add deployment guide`<br>`docs(api): update swagger specifications`<br>`docs(contributing): add PR guidelines` |
-| style | 🎨 | Code style/formatting | `style: apply prettier formatting`<br>`style(css): standardize color variables`<br>`style(lint): fix eslint warnings`<br>`style(components): organize imports` |
+| init | 🎉 | Project initialization | `init: bootstrap project`<br>`init(v2): start major version`<br>`init(monorepo): setup workspace` |
+| feat | ✨ | New features | `feat: add user authentication`<br>`feat(dashboard): add data visualization`<br>`feat(api): implement endpoints` |
+| fix | 🐛 | Bug fixes | `fix: resolve memory leak`<br>`fix(auth): fix token expiration`<br>`fix(ui): correct alignment` |
+| docs | 📝 📚 | Documentation | `docs: update API docs`<br>`docs(readme): add deployment guide`<br>`docs(api): update specs` |
+| style | 🎨 | Code style/formatting | `style: apply prettier formatting`<br>`style(css): standardize colors`<br>`style(lint): fix warnings` |
 
 ### Technical Changes
 
 | Type | Emoji | Purpose | Examples |
 |------|-------|---------|----------|
-| refactor | ♻️ | Code restructuring | `refactor: convert to TypeScript`<br>`refactor(auth): switch to JWT tokens`<br>`refactor(api): migrate to Express middleware`<br>`refactor(store): implement Redux Toolkit` |
-| perf | ⚡️ | Performance improvements | `perf: optimize image loading`<br>`perf(queries): add database indexes`<br>`perf(api): implement response caching`<br>`perf(bundle): reduce JavaScript payload` |
-| test | ✅ | Testing changes | `test: add user service unit tests`<br>`test(api): implement integration tests`<br>`test(e2e): add checkout flow tests`<br>`test(auth): add login validation tests` |
+| refactor | ♻️ | Code restructuring | `refactor: convert to TypeScript`<br>`refactor(auth): switch to JWT`<br>`refactor(api): improve structure` |
+| perf | ⚡️ | Performance improvements | `perf: optimize loading`<br>`perf(queries): add indexes`<br>`perf(api): implement caching` |
+| test | ✅ 🧪 | Testing changes | `test: add unit tests`<br>`test(api): add integration tests`<br>`test(e2e): add flow tests` |
 
 ### Infrastructure
 
 | Type | Emoji | Purpose | Examples |
 |------|-------|---------|----------|
-| build | 👷 | Build system | `build: upgrade to webpack 5`<br>`build(deps): update node packages`<br>`build(docker): optimize container size`<br>`build(assets): add image optimization` |
-| ci | 💚 | CI/CD changes | `ci: add automated deployment`<br>`ci(github): setup action workflows`<br>`ci(tests): add coverage reporting`<br>`ci(docker): add multi-stage builds` |
-| chore | 🔧 | Maintenance | `chore: update dependencies`<br>`chore(git): update ignore rules`<br>`chore(deps): bump package versions`<br>`chore(scripts): update build commands` |
+| build | 👷 | Build system | `build: upgrade webpack`<br>`build(deps): update packages`<br>`build(docker): optimize image` |
+| ci | 💚 | CI/CD changes | `ci: add deployment`<br>`ci(github): setup actions`<br>`ci(tests): add coverage` |
+| chore | 🔧 | Maintenance tasks | `chore: update dependencies`<br>`chore(git): update ignore`<br>`chore(deps): bump versions` |
 
-### Security & Critical
-
-| Type | Emoji | Purpose | Examples |
-|------|-------|---------|----------|
-| security | 🔒 | Security updates | `security: implement XSS protection`<br>`security(auth): add rate limiting`<br>`security(api): add input validation`<br>`security(deps): patch vulnerabilities` |
-| revert | ⏪️ | Reverting changes | `revert: remove faulty feature`<br>`revert(auth): return to session auth`<br>`revert(ui): restore previous design`<br>`revert(api): rollback breaking changes` |
-| init | 🎉 | Project initialization | `init: bootstrap project`<br>`init(v2): start major version`<br>`init(feature): setup new module`<br>`init(monorepo): setup workspace` |
-
-### Development Flow
+### Additional Types
 
 | Type | Emoji | Purpose | Examples |
 |------|-------|---------|----------|
-| wip | 🚧 | Work in progress | `wip: start oauth implementation`<br>`wip(ui): draft dashboard layout`<br>`wip(api): begin graphql migration`<br>`wip(feat): implement shopping cart` |
-| deps | ⬆️ | Dependencies | `deps: upgrade react to v18`<br>`deps(security): update vulnerable packages`<br>`deps(types): update typescript definitions`<br>`deps(ui): upgrade material-ui` |
-
-### Feature Specific
-
-| Type | Emoji | Purpose | Examples |
-|------|-------|---------|----------|
-| ui | 🎨 | UI/UX changes | `ui: redesign login page`<br>`ui(theme): implement dark mode`<br>`ui(mobile): improve responsive layout`<br>`ui(components): update button styles` |
-| data | 🗃️ | Data changes | `data: update seed files`<br>`data(migration): add new columns`<br>`data(cache): implement redis storage`<br>`data(backup): add automated backups` |
-| config | ⚙️ | Configuration | `config: update environment variables`<br>`config(webpack): optimize bundling`<br>`config(aws): update lambda settings`<br>`config(api): adjust rate limits` |
+| deps | 📦 | Dependencies | `deps: upgrade react`<br>`deps(security): patch packages`<br>`deps(types): update definitions` |
+| security | 🔒 | Security updates | `security: add XSS protection`<br>`security(auth): add rate limiting`<br>`security(api): add validation` |
+| revert | ⏪️ | Revert changes | `revert: remove feature`<br>`revert(auth): restore sessions`<br>`revert(ui): restore design` |
+| wip | 🚧 | Work in progress | `wip: start oauth`<br>`wip(ui): draft layout`<br>`wip(api): begin migration` |
+| deploy | 🚀 | Deployment | `deploy: release v1.0`<br>`deploy(staging): update env`<br>`deploy(prod): migrate db` |
 
 ## 🎯 Scope Examples
 
